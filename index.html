@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURUM — Premium Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Custom cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- Gold particles -->
+    <canvas id="particles"></canvas>
+
+    <!-- Progress bar -->
+    <div class="progress" id="progress"></div>
+
+    <header id="header">
+        <a href="#" class="logo">
+            <span class="logo-mark">A</span>
+            <span class="logo-text">AURUM</span>
+        </a>
+        <nav id="mainNav">
+            <a href="#features">Xizmatlar</a>
+            <a href="#stats">Natijalar</a>
+            <a href="#reviews">Sharhlar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+        <div class="header-actions">
+            <button type="button" class="btn btn-small" data-open-register>Ro'yxatdan o'tish</button>
+            <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Menyu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+    <div class="nav-overlay"></div>
+
+    <main>
+        <section class="hero">
+            <div class="glow glow-1"></div>
+            <div class="glow glow-2"></div>
+            <div class="hero-inner">
+                <span class="badge reveal">✦ Yangi avlod premium tajriba</span>
+                <h1 class="reveal">
+                    Hashamatni<br />
+                    <span class="gradient-text">his qiling</span>
+                </h1>
+                <p class="reveal">
+                    Biz shunchaki sayt yasamaymiz — biz brendingiz uchun unutilmas
+                    raqamli tajriba yaratamiz. Har bir piksel, har bir animatsiya
+                    mukammallikka intiladi.
+                </p>
+                <div class="hero-actions reveal">
+                    <button type="button" class="btn" data-open-register>Ro'yxatdan o'tish</button>
+                    <a href="#features" class="btn btn-ghost">Batafsil →</a>
+                </div>
+                <div class="scroll-hint reveal">
+                    <span></span> Pastga suring
+                </div>
+            </div>
+        </section>
+
+        <!-- Marquee -->
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>DIZAYN</span><i>◆</i><span>BRENDING</span><i>◆</i><span>ANIMATSIYA</span><i>◆</i>
+                <span>DASTURLASH</span><i>◆</i><span>SEO</span><i>◆</i><span>STRATEGIYA</span><i>◆</i>
+                <span>DIZAYN</span><i>◆</i><span>BRENDING</span><i>◆</i><span>ANIMATSIYA</span><i>◆</i>
+                <span>DASTURLASH</span><i>◆</i><span>SEO</span><i>◆</i><span>STRATEGIYA</span><i>◆</i>
+            </div>
+        </div>
+
+        <section class="features" id="features">
+            <div class="section-head reveal">
+                <span class="eyebrow">Nega biz?</span>
+                <h2>Mukammallik — <span class="gradient-text">odat</span></h2>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <div class="card-icon">◈</div>
+                    <h3>Zamonaviy dizayn</h3>
+                    <p>Minimalizm va hashamat uyg'unligi. Har bir detal sizning brendingizni yorqin ajratib turadi.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">⚡</div>
+                    <h3>Chaqmoq tezligi</h3>
+                    <p>Mukammal optimallashtirilgan kod. Sahifalar bir lahzada yuklanadi, foydalanuvchi kutmaydi.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">✦</div>
+                    <h3>Jonli animatsiya</h3>
+                    <p>Harakat — hayot. Silliq animatsiyalar saytingizga nafas olib, uni tirik va esda qolarli qiladi.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">◉</div>
+                    <h3>Mobil moslashuv</h3>
+                    <p>Telefon, planshet yoki monitor — har qanday ekranda benuqson ko'rinish va tajriba.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="stats" id="stats">
+            <div class="stat reveal">
+                <h3 class="counter" data-target="240">0</h3>
+                <p>Yakunlangan loyiha</p>
+            </div>
+            <div class="stat reveal">
+                <h3 class="counter" data-target="98" data-suffix="%">0</h3>
+                <p>Mijoz mamnuniyati</p>
+            </div>
+            <div class="stat reveal">
+                <h3 class="counter" data-target="12">0</h3>
+                <p>Xalqaro mukofot</p>
+            </div>
+            <div class="stat reveal">
+                <h3 class="counter" data-target="7">0</h3>
+                <p>Yillik tajriba</p>
+            </div>
+        </section>
+
+        <section class="reviews" id="reviews">
+            <div class="section-head reveal">
+                <span class="eyebrow">Mijozlar so'zi</span>
+                <h2>Ishonch — <span class="gradient-text">natijada</span></h2>
+            </div>
+            <div class="cards reviews-grid">
+                <article class="card review reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-quote">
+                        AURUM jamoasi brendimizni butunlay yangi darajaga olib chiqdi.
+                        Sayt ishga tushgan birinchi oyda so'rovlar uch barobar oshdi.
+                    </p>
+                    <div class="review-author">
+                        <span class="avatar">DK</span>
+                        <div class="review-meta">
+                            <strong>Dilshod Karimov</strong>
+                            <span>Nova Studio, asoschisi</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card review reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-quote">
+                        Har bir detalga e'tibor va aql bovar qilmas tezlik. Loyiha
+                        muddatidan bir hafta oldin topshirildi, sifat esa kutganimizdan yuqori.
+                    </p>
+                    <div class="review-author">
+                        <span class="avatar">MY</span>
+                        <div class="review-meta">
+                            <strong>Madina Yusupova</strong>
+                            <span>Zarin Cosmetics, marketing rahbari</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="card review reveal">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-quote">
+                        Animatsiyalar shunchaki chiroyli emas — ular mahsulotni
+                        tushuntiradi. Natijada konversiya sezilarli darajada o'sdi.
+                    </p>
+                    <div class="review-author">
+                        <span class="avatar">SR</span>
+                        <div class="review-meta">
+                            <strong>Sardor Rahimov</strong>
+                            <span>Fintech mahsulot menejeri</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta" id="contact">
+            <div class="glow glow-3"></div>
+            <div class="cta-inner reveal">
+                <span class="eyebrow">Tayyormisiz?</span>
+                <h2>G'oyangizni <span class="gradient-text">haqiqatga</span> aylantiramiz</h2>
+                <p>Bir qadam qoldi. Biz bilan bog'laning va brendingizni yangi bosqichga olib chiqing.</p>
+                <div class="cta-actions">
+                    <button type="button" class="btn" data-open-register>Ro'yxatdan o'tish</button>
+                    <a href="mailto:hello@aurum.uz" class="btn btn-ghost">hello@aurum.uz</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <a href="#" class="logo">
+                <span class="logo-mark">A</span>
+                <span class="logo-text">AURUM</span>
+            </a>
+            <p>© 2026 AURUM. Hashamat — har bir detalda.</p>
+        </div>
+    </footer>
+
+    <!-- Registration modal -->
+    <div class="modal" id="registerModal" aria-hidden="true">
+        <div class="modal-overlay" data-close-register></div>
+        <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="registerTitle">
+            <button type="button" class="modal-close" data-close-register aria-label="Yopish">✕</button>
+            <span class="eyebrow">AURUM a'zoligi</span>
+            <h2 id="registerTitle">Ro'yxatdan <span class="gradient-text">o'ting</span></h2>
+            <p class="modal-sub">Bir daqiqada hisob yarating va loyihalarga birinchi bo'lib kirish huquqini oling.</p>
+
+            <form id="registerForm" novalidate>
+                <div class="field">
+                    <label for="regName">Ismingiz</label>
+                    <input id="regName" name="name" type="text" placeholder="Ism Familiya" autocomplete="name" />
+                    <span class="field-error" data-error-for="regName"></span>
+                </div>
+                <div class="field">
+                    <label for="regEmail">Email</label>
+                    <input id="regEmail" name="email" type="email" placeholder="siz@example.com" autocomplete="email" />
+                    <span class="field-error" data-error-for="regEmail"></span>
+                </div>
+                <div class="field">
+                    <label for="regPhone">Telefon</label>
+                    <input id="regPhone" name="phone" type="tel" placeholder="+998 90 123 45 67" autocomplete="tel" />
+                    <span class="field-error" data-error-for="regPhone"></span>
+                </div>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="regPassword">Parol</label>
+                        <div class="input-wrap">
+                            <input id="regPassword" name="password" type="password" placeholder="Kamida 8 belgi" autocomplete="new-password" />
+                            <button type="button" class="pw-toggle" data-toggle-password="regPassword" aria-label="Parolni ko'rsatish">◉</button>
+                        </div>
+                        <div class="strength" id="pwStrength">
+                            <div class="strength-track"><span class="strength-fill"></span></div>
+                            <span class="strength-label">Parol kuchi</span>
+                        </div>
+                        <span class="field-error" data-error-for="regPassword"></span>
+                    </div>
+                    <div class="field">
+                        <label for="regConfirm">Parolni tasdiqlang</label>
+                        <div class="input-wrap">
+                            <input id="regConfirm" name="confirm" type="password" placeholder="Yana bir marta" autocomplete="new-password" />
+                            <button type="button" class="pw-toggle" data-toggle-password="regConfirm" aria-label="Parolni ko'rsatish">◉</button>
+                        </div>
+                        <span class="field-error" data-error-for="regConfirm"></span>
+                    </div>
+                </div>
+                <label class="checkbox">
+                    <input type="checkbox" id="regTerms" name="terms" />
+                    <span>Shartlar va maxfiylik siyosatiga roziman</span>
+                </label>
+                <span class="field-error" data-error-for="regTerms"></span>
+                <button type="submit" class="btn btn-block">Hisob yaratish</button>
+                <p class="form-msg" id="regMsg" role="status"></p>
+            </form>
+
+            <div class="modal-success" id="regSuccess" hidden>
+                <div class="success-icon">✓</div>
+                <h3>Xush kelibsiz!</h3>
+                <p id="regSuccessText"></p>
+                <button type="button" class="btn" data-close-register>Yopish</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
